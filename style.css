@@ -1,0 +1,163 @@
+/* =========================
+   RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* =========================
+   GRID LAYOUT (DESKTOP)
+========================= */
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    grid-template-areas:
+        "header header header"
+        "left content right"
+        "cards cards cards"
+        "footer footer footer";
+    gap: 15px;
+    min-height: 100vh;
+    padding: 15px;
+    background: #f2f2f2;
+}
+
+/* =========================
+   HEADER
+========================= */
+.header {
+    grid-area: header;
+    background: #f4a261;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+/* =========================
+   SIDEBARS
+========================= */
+.sidebar {
+    background: #e9c46a;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.left-sidebar {
+    grid-area: left;
+}
+
+.right-sidebar {
+    grid-area: right;
+}
+
+.sidebar ul {
+    list-style: none;
+    margin-top: 10px;
+}
+
+.sidebar li {
+    background: #fff;
+    margin-bottom: 8px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 6px;
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+.content {
+    grid-area: content;
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    line-height: 1.6;
+}
+
+/* Responsive Image */
+.content-img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+    border-radius: 6px;
+}
+
+/* =========================
+   CARDS
+========================= */
+.cards {
+    grid-area: cards;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: #9ae347;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+    grid-area: footer;
+    background: #264653;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* =========================
+   TABLET VIEW (≤768px)
+========================= */
+@media (max-width: 768px) {
+    .grid-container {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "header header"
+            "content content"
+            "left right"
+            "cards cards"
+            "footer footer";
+    }
+
+    .sidebar {
+        text-align: center;
+    }
+}
+
+/* =========================
+   MOBILE VIEW (≤480px)
+========================= */
+@media (max-width: 480px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "header"
+            "content"
+            "left"
+            "right"
+            "cards"
+            "footer";
+    }
+
+    .content,
+    .sidebar,
+    .card {
+        text-align: center;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
