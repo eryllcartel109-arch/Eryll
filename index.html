@@ -1,70 +1,151 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <title>Activity</title>
+    <title>Angie Eatery | Manamit kag Barato</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-</head>
 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Poppins', sans-serif; background-color: #f8f9fa; }
+        .hero-section { background: #ffc107; color: #333; }
+        .sidebar-title { border-bottom: 2px solid #ffc107; padding-bottom: 10px; margin-bottom: 15px; }
+        .list-group-item:hover { background-color: #ffc107; color: white; cursor: pointer; transition: 0.3s; }
+        .food-card { transition: transform 0.3s; border: none; }
+        .food-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        .footer { background-color: #212529; color: #fff; padding: 2rem 0; }
+    </style>
+</head>
 <body>
 
-    <div class="grid-container">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">ANGIE EATERY</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Best Sellers</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
 
-        <header class="header">
-            <h1 style="font-style: ;">Welcome to Angie Eatery</h1>
-            <p>Presyo barato kag manamit wala gakapan.os kay gina init lang</p>
-        </header>
+    <header class="hero-section text-center p-5 shadow-sm">
+        <h1 class="display-4 fw-bold">Welcome to Angie Eatery</h1>
+        <p class="lead italic">"Presyo barato kag manamit, wala gakapan-os kay gina init lang!"</p>
+    </header>
 
-        <!-- Left Sidebar -->
-        <aside class="sidebar left-sidebar">
-            <h3 style="text-align: center;color: black; ">Menu</h3>
-            <ul>
-                <li>BAKA</li>
-                <li>BABOY</li>
-                <li>MANOK</li>
-                <li>ISDA</li>
-                <li>GULAY</li>
-            </ul>
-        </aside>
+    <div class="container mt-5">
+        <div class="row">
 
-        <main class="content">
-            <h2 style="text-align: center;">Angie Eatery</h2>
-            <img src="kfood.jpg" alt="Reminders" class="content-img">
-            <p>
-                Food comes first. At our eatery, every plate is filled with great taste, comfort, and value because we believe delicious food should be for everyone—whether it’s a simple meal or a special day. We don’t just serve food; we serve care and happiness, making sure every dish is fresh, clean, and satisfying from breakfast to dinner. Here, you’ll enjoy every bite, leave with a full stomach and a smile, and always feel welcome to come back again.
-            </p>
-        </main>
+            <aside class="col-md-3 mb-4">
+                <div class="bg-white p-4 rounded shadow-sm">
+                    <h5 class="sidebar-title">Categories</h5>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item">🥩 BAKA (Beef)</li>
+                        <li class="list-group-item">🐷 BABOY (Pork)</li>
+                        <li class="list-group-item">🍗 MANOK (Chicken)</li>
+                        <li class="list-group-item">🐟 ISDA (Fish)</li>
+                        <li class="list-group-item">🥦 GULAY (Veggie)</li>
+                    </ul>
+                </div>
+            </aside>
 
-        <!-- Right Sidebar -->
-        <aside class="sidebar right-sidebar">
-            <h3 style="text-align: center;">DRINKS</h3>
-            <ul>
-                <li>Coke</li>
-                <li>Royal</li>
-                <li>Sprite</li>
-                <li>Pepsi</li>
-                <li>Mountain Dew </li>
-            </ul>
-        </aside>
+            <main class="col-md-6 text-center">
+                <div class="card mb-4 border-0 shadow-sm">
+                    <img src="kfood.jpg" alt="Delicious Food" class="card-img-top rounded">
+                    <div class="card-body">
+                        <h2 class="fw-bold">Our Philosophy</h2>
+                        <p class="text-muted">
+                            Food comes first. At our eatery, every plate is filled with great taste, comfort, and value because we believe
+                            delicious food should be for everyone—whether it’s a simple meal or a special day.
+                        </p>
+                    </div>
+                </div>
+            </main>
 
-        <!-- Cards Section -->
-        <section class="cards">
-            <div class="card">menu 1</div>
-            <div class="card">menu 2</div>
-            <div class="card">menu 3</div>
-            <div class="card">menu 4</div>
-            <div class="card">menu 5</div>
-        </section>
+            <aside class="col-md-3 mb-4">
+                <div class="bg-white p-4 rounded shadow-sm">
+                    <h5 class="sidebar-title">Cold Drinks</h5>
+                    <ul class="list-group list-group-flush text-center">
+                        <li class="list-group-item d-flex justify-content-between">Coke <span>₱20</span></li>
+                        <li class="list-group-item d-flex justify-content-between">Royal <span>₱20</span></li>
+                        <li class="list-group-item d-flex justify-content-between">Sprite <span>₱20</span></li>
+                        <li class="list-group-item d-flex justify-content-between">Pepsi <span>₱20</span></li>
+                        <li class="list-group-item d-flex justify-content-between">Mountain Dew <span>₱25</span></li>
+                    </ul>
+                </div>
+            </aside>
 
-        <!-- Footer -->
-        <footer class="footer">
-            <p>Happy Eating Mga Suki</p>
-        </footer>
+        </div>
 
+        <h3 class="text-center mt-5 mb-4 fw-bold">Daily Specials</h3>
+        <div class="row g-4 mb-5">
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="card food-card h-100 p-2">
+                    <div class="card-body text-center">
+                        <p class="h6">Nilaga Baka</p>
+                        <span class="badge bg-success">₱80.00</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="card food-card h-100 p-2">
+                    <div class="card-body text-center">
+                        <p class="h6">Adobo Manok</p>
+                        <span class="badge bg-success">₱50.00</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="card food-card h-100 p-2">
+                    <div class="card-body text-center">
+                        <p class="h6">Sinigang Baboy</p>
+                        <span class="badge bg-success">₱60.00</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="card food-card h-100 p-2">
+                    <div class="card-body text-center">
+                        <p class="h6">Lumpia</p>
+                        <span class="badge bg-success">₱15.00</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="card food-card h-100 p-2">
+                    <div class="card-body text-center">
+                        <p class="h6">Mongg0</p>
+                        <span class="badge bg-success">₱20.00</span>
+                    </div>
+                </div>
+            </div>
+             <div class="col-6 col-md-4 col-lg-2">
+                <div class="card food-card h-100 p-2">
+                    <div class="card-body text-center">
+                        <p class="h6">Fried Fish</p>
+                        <span class="badge bg-success">₱45.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
 
-</body>
+    <footer class="footer text-center">
+        <div class="container">
+            <p class="mb-0">© 2026 Angie Eatery - Happy Eating Mga Suki!</p>
+            <small class="text-muted">Open Daily: 7:00 AM - 8:00 PM</small>
+        </div>
+    </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
 </html>
